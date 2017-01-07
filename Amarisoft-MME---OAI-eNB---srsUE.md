@@ -16,3 +16,16 @@ As a result, we select Amarisoft MME, OAI eNB and srsUE to develop our stable SD
 
 The screenshot is as follows.
 
+The screenshot of Amarisoft MME. As we can see, the srsUE is registered.
+
+![Amarisoft MME](https://github.com/weixingguang/blogpicture/blob/master/MME.png)
+
+The screenshot of OAI eNB. As we can see, the uplink is stable.
+
+![OAI eNB](https://github.com/weixingguang/blogpicture/blob/master/eNB.png)
+
+The screenshot of srsUE. As we can see, the downlink is stable too.
+![srsUE](https://github.com/weixingguang/blogpicture/blob/master/srsUE.png)
+
+The screenshot of Amarifot MME, OAI eNB and srsUE.
+![](https://github.com/weixingguang/blogpicture/blob/master/All.png)
